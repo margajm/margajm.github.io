@@ -1,0 +1,6 @@
+# Archivos de trabajo que viven en el repositorio y no se publican en la web
+exclude:
+  - README.md
+  - AGENTS.md
+  - SECURITY.md
+  - specs
