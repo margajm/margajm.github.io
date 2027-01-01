@@ -72,16 +72,18 @@ main,.contacto{display:block}
 
 /* un bloque por seccion */
 .bloque{position:relative;overflow:hidden;background:var(--t1);border-radius:48px;padding:40px 48px 48px;margin-bottom:56px;display:grid;gap:24px}
-.bloque.tono-b{background:var(--t2)}
+.bloque,.bloque.tono-b{background:linear-gradient(90deg,#e3f7f8 0,#d4f3f5 25%,#bcecf0 48%,#a3e5ec 69%,#89dee8 92%,#87dde8 100%)}
+.bloque-head{min-height:128px;align-content:center}
+.bloque-head>:not(.deco){position:relative;z-index:1}
 .bloque-head{display:grid;grid-template-columns:auto 1fr;column-gap:20px;align-items:center;padding-right:180px}
 .num{display:grid;place-items:center;width:70px;height:70px;border-radius:50%;background:#fff;color:var(--hondo);font-family:var(--display);font-size:1.75rem}
 .bloque-head p{grid-column:2;font-weight:600}
-.deco{position:absolute;top:16px;right:36px;width:160px;height:160px;background:center/contain no-repeat;pointer-events:none}
-#video .deco{background-image:url(deco-video.svg)}
-#marketing .deco{background-image:url(deco-megafono.svg)}
-#brochures .deco{background-image:url(deco-conejo.svg)}
-#redes .deco{background-image:url(deco-foco.svg)}
-#uxui .deco{background-image:url(deco-ux.svg)}
+.deco{position:absolute;top:0;right:0;width:46.1%;aspect-ratio:836/242;background:center/100% 100% no-repeat;pointer-events:none}
+#video .deco{background-image:url(img/arte-video.webp)}
+#marketing .deco{background-image:url(img/arte-marketing.webp)}
+#brochures .deco{background-image:url(img/arte-brochures.webp)}
+#redes .deco{background-image:url(img/arte-redes.webp)}
+#uxui .deco{background-image:url(img/arte-uxui.webp)}
 .card{background:#fff;border-radius:32px;box-shadow:var(--sombra);min-width:0;position:relative;z-index:1}
 .destacado{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:28px;padding:24px}
 .media{display:block;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:var(--t1);width:100%}
@@ -118,10 +120,10 @@ video.media{height:auto;object-fit:cover;background:#000}
 .pasos li::before{content:counter(paso);display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:var(--t3)}
 
 .contacto{position:relative;overflow:hidden;text-align:center;padding:72px 24px 48px}
-.contacto::before,.contacto::after{content:'';position:absolute;background:center/contain no-repeat;opacity:.6;z-index:-1}
+.contacto::before,.contacto::after{content:'';position:absolute;background:center/contain no-repeat;z-index:-1}
 .contacto{isolation:isolate}
-.contacto::before{width:300px;height:300px;left:2%;bottom:24px;background-image:url(deco-conejo.svg)}
-.contacto::after{width:280px;height:280px;right:2%;top:16px;background-image:url(deco-foco.svg)}
+.contacto::before{width:28.5%;aspect-ratio:535/518;left:0;bottom:0;background-image:url(img/arte-contacto-conejo.webp)}
+.contacto::after{width:28.7%;aspect-ratio:539/583;right:0;top:0;background-image:url(img/arte-contacto-foco.webp)}
 .contacto h2{font-size:clamp(4rem,12vw,9.4rem)}
 .contacto>p{max-width:34em;margin:8px auto 0;font-size:1.15rem;font-weight:500}
 .botones{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-top:32px}
@@ -326,6 +328,6 @@ video.caso-portada{aspect-ratio:16/9}
 .lentes-indice a{font-weight:800;font-size:.86rem;color:inherit}
 .l-A{background:#fff!important;border:3px solid var(--t4)}
 
-@media (max-width:760px){.contacto::before,.contacto::after{width:140px;height:140px;opacity:.45}}
+@media (max-width:760px){.contacto::before,.contacto::after{width:150px;opacity:.55}}
 
 .enlaces{list-style:none;padding:0;margin:0 0 1.5rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
