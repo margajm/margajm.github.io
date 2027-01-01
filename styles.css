@@ -30,7 +30,7 @@ h3{font-weight:900;letter-spacing:-.3px;line-height:1.25}
 .portada-movil{display:none}
 
 .barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(20px,calc((100% - 1328px)/2));background:rgba(255,255,255,.95)}
-.marca img{width:168px}
+.marca img{width:148px}
 .barra ul{display:flex;gap:6px}
 .barra li a{display:block;padding:9px 16px;border-radius:99px;font-size:.9rem;font-weight:700}
 .barra li a:hover{background:var(--t2)}
@@ -163,7 +163,7 @@ video.media{height:auto;object-fit:cover;background:#000}
 .destacado{padding:12px}
 .ficha{padding:0 6px 8px}
 .pasos{grid-template-columns:1fr}
-.marca img{width:116px}
+.marca img{width:104px}
 .barra{padding:8px 14px;gap:8px}
 .barra li a{padding:8px 9px;font-size:.8rem}
 html{scroll-padding-top:64px}
