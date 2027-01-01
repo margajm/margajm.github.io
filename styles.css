@@ -327,3 +327,5 @@ video.caso-portada{aspect-ratio:16/9}
 .l-A{background:#fff!important;border:3px solid var(--t4)}
 
 @media (max-width:760px){.contacto::before,.contacto::after{width:140px;height:140px;opacity:.45}}
+
+.enlaces{list-style:none;padding:0;margin:0 0 1.5rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
