@@ -335,3 +335,31 @@ video.caso-portada{aspect-ratio:16/9}
 .saber-hacer>div{background:#fff;border-radius:22px;padding:16px 18px}
 .saber-hacer .rotulo{margin:0 0 10px;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
 .saber-hacer .chips{margin-top:0}
+
+.lector.galeria{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));align-items:start}
+.lector.galeria img{width:100%}
+.lector.galeria.cuatro{grid-template-columns:repeat(4,1fr)}
+.lector.galeria.dos{grid-template-columns:repeat(2,1fr)}
+.lector.galeria.uno{grid-template-columns:1fr}
+.pie-pieza{margin:8px 0 0;text-align:center;font-size:.85rem}
+@media (max-width:700px){.lector.galeria.cuatro{grid-template-columns:repeat(2,1fr)}.lector.galeria.dos{grid-template-columns:1fr}}
+.indice{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 4px}
+.indice span{font-weight:700}
+.indice a{display:inline-flex;gap:8px;align-items:center;padding:10px 18px;border-radius:999px;background:#d8f1ee;color:#114b5f;font-weight:700;text-decoration:none}
+.indice b{background:#fff;border-radius:999px;padding:0 8px;font-size:.8rem}
+.grupo{margin:18px 0;padding:18px;border:1px solid #d5e8ec;border-radius:18px;scroll-margin-top:90px}
+.grupo>header{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.grupo>header img{width:64px;height:64px;border-radius:14px}
+.grupo h3{margin:0;font-size:1.25rem}
+.grupo>header p{margin:2px 0 0}
+.paso .grupo ul.fila{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:16px}
+.paso .grupo ul.fila>li{margin:0;padding:0;background:none;border-radius:0}
+.fila a{display:flex;flex-direction:column;gap:8px;align-items:center;text-decoration:none;color:inherit;font-size:.88rem;font-weight:600;text-align:center}
+.fila img{display:block;height:360px;width:auto;max-width:100%;object-fit:contain;border-radius:12px;box-shadow:0 2px 14px rgba(17,75,95,.14)}
+.fila a span{max-width:240px}
+.grupo summary{cursor:pointer;margin-top:14px;font-weight:700;color:#15799c}
+.grupo h4{margin:14px 0 10px}
+.paso .grupo ul.fila.arte img{height:auto;width:520px}
+.paso .grupo ul.fila.versiones img{height:260px}
+@media (max-width:700px){.fila img{height:230px}.paso .grupo ul.fila.versiones img{height:200px}.paso .grupo ul.fila.arte img{width:100%}}
+@media (max-width:700px){.paso .grupo ul.fila{gap:10px}.paso .grupo ul.fila>li{flex:0 0 calc(50% - 5px);min-width:0}.paso .grupo ul.fila.arte>li{flex-basis:100%}.paso .grupo ul.fila img,.paso .grupo ul.fila.versiones img{width:100%;height:auto}.grupo{padding:12px}}
