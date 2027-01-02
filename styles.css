@@ -29,7 +29,7 @@ h3{font-weight:900;letter-spacing:-.3px;line-height:1.25}
 .z-view{left:3.35%;top:87.8%;width:12.25%;height:7.35%}
 .portada-movil{display:none}
 
-.barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(20px,calc((100% - 1328px)/2));background:rgba(255,255,255,.95)}
+.barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(20px,calc((100% - 1328px)/2));background:#fff}
 .marca img{width:148px}
 .barra ul{display:flex;gap:6px}
 .barra li a{display:block;padding:9px 16px;border-radius:99px;font-size:.9rem;font-weight:700}
