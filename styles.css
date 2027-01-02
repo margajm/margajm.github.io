@@ -447,4 +447,4 @@ li[id^="c-"]:target>a,article[id^="c-"]:target{outline:4px solid var(--hondo);ou
 .perdida{width:min(560px,calc(100% - 32px));margin:0 auto;padding:48px 0 80px;text-align:center;display:grid;gap:18px;justify-items:center}
 .perdida h1{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--hondo);font-size:clamp(2rem,7vw,3.4rem);line-height:1.15}
 
-.perdida img{width:min(240px,60vw);height:auto}
+.perdida img{-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent);mask-image:radial-gradient(closest-side,#000 62%,transparent);width:min(240px,60vw);height:auto}
