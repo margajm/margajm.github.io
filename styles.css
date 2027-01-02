@@ -431,3 +431,20 @@ details.lentes[open]>summary{margin-bottom:12px}
 @supports not selector(:has(*)){.mirada .t-todo{display:grid}.mirada fieldset{display:none}}
 [id^="c-"]{scroll-margin-top:96px}
 li[id^="c-"]:target>a,article[id^="c-"]:target{outline:4px solid var(--hondo);outline-offset:3px}
+
+/* segunda ronda: seguir viendo, enlaces visitados, dedo y página perdida */
+.seguir{display:grid;gap:14px}
+.siguiente{display:flex;align-items:center;gap:18px;background:#fff;border-radius:28px;padding:14px 22px 14px 14px;box-shadow:var(--sombra);color:inherit;text-decoration:none}
+.siguiente img{flex:none;width:132px;height:88px;object-fit:cover;object-position:top;border-radius:18px}
+.siguiente span{display:grid;gap:4px;min-width:0}
+.siguiente small{font-size:.68rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;color:var(--hondo)}
+.siguiente strong{font-size:1.15rem;line-height:1.25}
+.siguiente b{margin-left:auto;font-size:1.6rem;color:var(--hondo)}
+.minis a:visited strong,.tres a:visited h3,.siguiente:visited strong{color:#654a9c}
+.rapido dt{color:#0f5f7a}
+.mirada label{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:760px){.barra li a{display:inline-flex;align-items:center;min-height:34px;padding-top:4px;padding-bottom:4px}.siguiente{gap:12px;padding-right:14px}.siguiente img{width:96px;height:72px}.siguiente strong{font-size:1rem}}
+.perdida{width:min(560px,calc(100% - 32px));margin:0 auto;padding:48px 0 80px;text-align:center;display:grid;gap:18px;justify-items:center}
+.perdida h1{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--hondo);font-size:clamp(2rem,7vw,3.4rem);line-height:1.15}
+
+.perdida img{width:min(240px,60vw);height:auto}
