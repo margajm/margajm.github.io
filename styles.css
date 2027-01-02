@@ -462,3 +462,6 @@ li[id^="c-"]:target>a,article[id^="c-"]:target{outline:4px solid var(--hondo);ou
 .barra ul{margin-left:auto}
 @media (max-width:700px){.barra:has(li:nth-child(5)){display:grid;grid-template-columns:auto 1fr;grid-template-areas:"marca enlaces" "idioma enlaces";align-items:center;row-gap:4px}.barra:has(li:nth-child(5)) .marca{grid-area:marca}.barra:has(li:nth-child(5)) ul{grid-area:enlaces;justify-self:end}.barra:has(li:nth-child(5)) .idioma{grid-area:idioma;justify-self:start}}
 @media (max-width:700px){.barra:not(:has(li:nth-child(5))) .marca img{width:72px;height:auto}.barra:not(:has(li:nth-child(5))) ul{flex-wrap:nowrap;white-space:nowrap}}
+.t-idiomas{margin:14px 0 10px;font-size:1.05rem}
+#estudios{scroll-margin-top:90px}
+.experiencia .herramientas li{display:block;padding:8px 16px}.experiencia .herramientas li::before,.experiencia .herramientas li::after{content:none}
